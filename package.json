@@ -1,0 +1,39 @@
+{
+  "name": "token-budget",
+  "version": "1.0.0",
+  "description": "Agent Token Budget & Self-Evolution Tracker — real-time token counting, budget guardrails, and evolution logging for MCP-compatible AI agents",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "token-budget": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "ts-node --esm src/cli.ts",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "keywords": [
+    "token",
+    "budget",
+    "mcp",
+    "ai-agent",
+    "cost-tracking",
+    "llm"
+  ],
+  "author": "Forge <innovation@openclaw.dev>",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "tiktoken": "^1.0.22",
+    "ts-node": "^10.9.2",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
